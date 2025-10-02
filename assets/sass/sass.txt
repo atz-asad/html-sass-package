@@ -1,0 +1,5 @@
+
+sass --watch assets/sass/base/base.scss:assets/css/base.css
+sass --watch assets/sass/header/header.scss:assets/css/header.css
+sass --watch assets/sass/page/home-page.scss:assets/css/home-page.css
+sass --watch assets/sass/footer/footer.scss:assets/css/footer.css

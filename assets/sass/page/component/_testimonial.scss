@@ -1,0 +1,211 @@
+/* -----------------------------------------
+  Testimonial  CSS
+----------------------------------------- */
+.testimonial-area {
+  position: relative;
+  overflow: hidden;
+  background: #F4FFFE;
+  background: rgba(var(--bs-primary-rgb), 0.08);
+
+  .testimonial-item-wrapper {
+    width: 760px;
+    height: 760px;
+    border-radius: 50%;
+    border: 1px solid var(--bs-border-color);
+    margin-inline: auto;
+    margin-top: -75px;
+    padding-top: 140px;
+    margin-bottom: -75px;
+    position: relative;
+    z-index: 1;
+
+    .user-1 {
+      --size: 70px;
+      height: var(--size);
+      width: var(--size);
+      border-radius: 50%;
+      overflow: hidden;
+      position: absolute;
+      top: 50%;
+      left: -35px;
+    }
+
+    .user-2 {
+      --size: 40px;
+      height: var(--size);
+      width: var(--size);
+      border-radius: 50%;
+      overflow: hidden;
+      position: absolute;
+      bottom: 17%;
+      left: 8%;
+    }
+
+    .user-3 {
+      --size: 76px;
+      height: var(--size);
+      width: var(--size);
+      border-radius: 50%;
+      overflow: hidden;
+      position: absolute;
+      bottom: 17%;
+      right: 4%;
+    }
+
+    .user-4 {
+      --size: 40px;
+      height: var(--size);
+      width: var(--size);
+      border-radius: 50%;
+      overflow: hidden;
+      position: absolute;
+      bottom: 40%;
+      right: -2%;
+    }
+
+    .round-1 {
+      position: absolute;
+      content: '';
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: calc(100% - 90px);
+      width: calc(100% - 90px);
+      border: 1px solid var(--bs-border-color);
+      border-radius: 50%;
+      z-index: -1;
+    }
+
+    .round-2 {
+      position: absolute;
+      content: '';
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: calc(100% - 180px);
+      width: calc(100% - 180px);
+      border: 1px solid var(--bs-border-color);
+      border-radius: 50%;
+      z-index: -1;
+
+      .user-5 {
+        --size: 60px;
+        height: var(--size);
+        width: var(--size);
+        border-radius: 50%;
+        overflow: hidden;
+        position: absolute;
+        bottom: 23%;
+        left: 0%;
+      }
+    }
+
+    .round-3 {
+      position: absolute;
+      content: '';
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: calc(100% - 270px);
+      width: calc(100% - 270px);
+      border: 1px solid var(--bs-border-color);
+      border-radius: 50%;
+      z-index: -1;
+
+      .user-6 {
+        --size: 50px;
+        height: var(--size);
+        width: var(--size);
+        border-radius: 50%;
+        overflow: hidden;
+        position: absolute;
+        bottom: -5%;
+        left: 46%;
+      }
+
+      .user-7 {
+        --size: 58px;
+        height: var(--size);
+        width: var(--size);
+        border-radius: 50%;
+        overflow: hidden;
+        position: absolute;
+        bottom: 23%;
+        right: -1%;
+      }
+    }
+  }
+
+  .testimonial-heading {
+    max-width: 500px;
+    margin-inline: auto;
+  }
+
+  .testimonial-slider {
+    position: relative;
+    max-width: 380px;
+    margin-inline: auto;
+    text-align: center;
+    padding-bottom: 70px;
+
+    .testimonial-desc {
+      font-style: italic;
+      font-size: 14px;
+    }
+  }
+
+  .vactor-1 {
+    position: absolute;
+    left: 5%;
+    bottom: 10%;
+    animation: moveDownUP-2 6s linear infinite alternate both;
+  }
+
+  .vactor-2 {
+    position: absolute;
+    right: 5%;
+    top: 10%;
+    animation: moveUpDown-2 6s linear infinite alternate both;
+  }
+
+
+}
+
+@media (max-width: 1199.98px) {
+  .testimonial-area .vactor {
+    display: none;
+  }
+}
+
+@media (max-width: 992.98px) {
+  .testimonial-area .testimonial-item-wrapper {
+    height: 100%;
+    width: 100%;
+    border: none;
+    border-radius: inherit;
+    padding-top: 70px;
+    padding-bottom: 45px;
+    margin-top: inherit;
+    margin-bottom: inherit;
+
+    .testimonial-slider {
+      max-width: 100%;
+    }
+
+    .user-images {
+      display: none;
+    }
+
+    .round-1,
+    .round-2,
+    .round-3 {
+      display: none;
+    }
+  }
+}
+
+
+
+/* -----------------------------------------
+  Testimonial  CSS End
+----------------------------------------- */

@@ -1,0 +1,45 @@
+/*
+************
+*************************
+
+Template Name: Gympro-html-template
+Author: kreativdev
+Author URI: https://themeforest.net/user/kreativdev
+Description: Gympro-html-template.
+Tags: Gympro,medical,healthcare,clinic,hospital,responsive,html5,css3,modern,appointment,health services,medical website,landing page,consultation,case management,specialist,telemedicine
+Version: 1.0.0
+-----------------------------------------------------------------------------------
+
+>>> TABLE OF CONTENTS:
+=================== 
+01. spacer css
+02. typography css
+03. lazyload css
+04. variable css
+05. form css
+05. button css
+07. header css
+08. hero css
+09. category css
+10. product css
+11. banner css
+12. footer css
+
+
+******************************************************* 
+*************************************************************** */
+
+// base
+
+@import "component/spacer";
+@import "component/typography";
+@import "component/lazyload";
+@import "component/form.scss";
+@import "component/button.scss";
+@import "component/niceselect.scss";
+@import "component/select2.scss";
+@import "component/pagination.scss";
+@import "component/tabnav.scss";
+@import "component/accordion.scss";
+@import "component/custom-animation.scss";
+@import "component/back-to-top.scss";

@@ -1,0 +1,59 @@
+/*-------------------------
+  Blog css 
+---------------------------*/
+.section-blog {
+  position: relative;
+  overflow: hidden;
+
+  .blog-card {
+    transition: all 0.3s ease;
+
+    .blog-image {
+      position: relative;
+
+      img {
+        transition: .3s ease-in-out;
+      }
+    }
+
+    .blog-content {
+      padding: 30px 18px 20px 0px;
+    }
+
+    &:hover .blog-image img {
+      -webkit-transform: scale(1.2);
+      transform: scale(1.2);
+    }
+
+    .btn-link {
+      text-decoration: underline;
+      font-weight: 18px;
+      font-weight: 600;
+    }
+
+  }
+
+  .blog-card-row {
+    display: flex;
+    gap: 30px;
+
+    .blog-image {
+      max-width: 380px;
+      min-width: 300px;
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 768.98px) {
+  .section-blog .blog-card-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .section-blog .blog-card-row .blog-image {
+    min-width: 100%;
+    max-width: 100%;
+    order: -1;
+  }
+}

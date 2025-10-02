@@ -1,0 +1,42 @@
+/*---------------------------
+  Category css 
+--------------------------- */
+.category-area {
+  position: relative;
+  overflow: hidden;
+
+  .category-card {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: #EEFFFE;
+    background: rgba(var(--bs-primary-rgb), 0.08);
+    text-align: center;
+    padding: 24px;
+    cursor: pointer;
+
+    .card_img {
+      max-width: 83px;
+      margin-inline: auto;
+      margin-bottom: 30px;
+
+      img {
+        transition: transform 0.5s ease;
+      }
+    }
+
+    &:hover {
+      box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+      .card_img img {
+        transform: scale(1.1) rotate(30deg);
+      }
+    }
+  }
+
+  .swiper-pagination-bullet {
+    width: 25px;
+    height: 8px;
+    border-radius: 7px;
+  }
+
+}

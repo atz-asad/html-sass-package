@@ -1,0 +1,33 @@
+/*-----------------------------------
+ Footer CSS 
+-----------------------------------*/
+.footer-area {
+  background-position: right center;
+  border-radius: 50px 50px 0 0;
+}
+.footer-area .socials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.footer-area .socials a {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(var(--bs-primary-rgb), 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+  color: var(--bs-primary);
+}
+.footer-area .socials a:hover {
+  background: rgba(var(--bs-primary-rgb), 1);
+  color: var(--bs-white);
+  transform: translateY(-5px);
+}
+
+/*# sourceMappingURL=footer.css.map */

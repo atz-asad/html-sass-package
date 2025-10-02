@@ -1,0 +1,138 @@
+/*-----------------------------------
+  Hero css 
+-----------------------------------*/
+
+.hero-area {
+  position: relative;
+  overflow: hidden;
+  z-index: 9;
+  padding-top: 50px;
+  background: rgba(var(--bs-primary-rgb), 0.40);
+
+  .content {
+    max-width: 600px;
+  }
+
+  .desc {
+    max-width: 550px;
+  }
+
+  .hero-image {
+    text-align: center;
+    position: relative;
+
+    .shape-1 {
+      position: absolute;
+      top: 20%;
+      left: 6%;
+      background: #fff;
+      border-radius: 7px;
+      padding: 11px 18px;
+      outline: 1px dashed var(--bs-primary);
+      z-index: 1;
+      animation: moveUpDown 4s linear infinite;
+
+      img {
+        max-width: 70px;
+      }
+
+      span {
+        display: block;
+        margin-top: 18px;
+        color: #20170B;
+        font-size: 14px;
+      }
+
+      // White border 
+      &::before {
+        content: "";
+        position: absolute;
+        top: -6px;
+        left: -6px;
+        right: -6px;
+        bottom: -6px;
+        background: white;
+        border-radius: 10px;
+        z-index: -1;
+      }
+    }
+
+    .shape-2 {
+      position: absolute;
+      bottom: 20%;
+      right: 6%;
+      background: #fff;
+      border-radius: 7px;
+      padding: 11px 18px;
+      outline: 1px dashed var(--bs-primary);
+      z-index: 1;
+      animation: moveUpDown 4s linear infinite;
+
+      img {
+        max-width: 70px;
+      }
+
+      span {
+        display: block;
+        margin-top: 18px;
+        color: #20170B;
+        font-size: 14px;
+      }
+
+      // White border 
+      &::before {
+        content: "";
+        position: absolute;
+        top: -6px;
+        left: -6px;
+        right: -6px;
+        bottom: -6px;
+        background: white;
+        border-radius: 10px;
+        z-index: -1;
+      }
+    }
+
+  }
+
+}
+
+@media (max-width:992.98px) {
+  .hero-area {
+    padding-top: 140px;
+    padding-bottom: 0px;
+
+    .hero-image {
+      text-align: center;
+      right: 0;
+    }
+  }
+}
+
+@media (max-width:992.98px) {
+  .hero-area .hero-image .shape-1 {
+    padding: 10px 10px;
+
+    span {
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    img {
+      max-width: 40px;
+    }
+  }
+
+  .hero-area .hero-image .shape-2 {
+    padding: 10px 10px;
+
+    span {
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    img {
+      max-width: 40px;
+    }
+  }
+}

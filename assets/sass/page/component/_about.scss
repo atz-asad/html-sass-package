@@ -1,0 +1,92 @@
+/*-----------------------------------
+  About us 
+-----------------------------------*/
+
+.about-area {
+  position: relative;
+  overflow: hidden;
+
+  .about-image {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 48%;
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .about-area-row {
+    --bs-gutter-x: 4rem;
+  }
+
+
+  .about-quote {
+    display: flex;
+    align-items: flex-start;
+    background: #F1FFFE;
+    background: rgba(var(--bs-primary-rgb), 0.07);
+    gap: 16px;
+    padding: 15px;
+    border-radius: 8px;
+
+    .image {
+      --size: 74px;
+      max-width: var(--size);
+      min-width: var(--size);
+      height: var(--size);
+      width: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+
+      img {
+        height: 100%;
+        width: 100%;
+      }
+    }
+
+    .content {
+      p {
+        font-weight: 500;
+        font-style: italic;
+      }
+    }
+  }
+
+
+  .btn-group {
+    display: flex;
+    align-items: center;
+    gap: 20px 30px;
+    flex-wrap: wrap;
+  }
+
+  .video_popup_btn {
+
+    .video-btn {
+      --size: 44px;
+      font-size: 18px;
+    }
+
+    span {
+      padding-inline-start: 20px;
+    }
+  }
+
+}
+
+@media (max-width: 1199.98px) {
+  .about-area .about-image {
+    position: inherit;
+    margin-bottom: 30px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 360.98px) {
+  .about-area .about-quote .image {
+    --size: 50px;
+  }
+}
